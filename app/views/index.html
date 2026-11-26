@@ -9,11 +9,14 @@
   One list item: the page link, then an optional description and Jira tickets.
   Pass tickets as a list of ids, for example ['CDMS-368'].
 #}
-{% macro prototypeLink(href, label, description, tickets) %}
+{% macro prototypeLink(href, label, description, tickets, updated) %}
   <li>
     <a class="govuk-link" href="{{ href }}">{{ label }}</a>
+    {%- if updated %}
+      <p class="govuk-hint govuk-!-font-size-16 govuk-!-margin-bottom-0">Last updated {{ updated }}</p>
+    {%- endif %}
     {%- if description or tickets %}
-      <p class="govuk-hint govuk-!-margin-bottom-0">
+      <p class="govuk-hint govuk-!-font-size-16 govuk-!-margin-bottom-0">
         {{- description -}}
         {%- if tickets %}
           {%- if description %} {% endif -%}
@@ -33,40 +36,60 @@
   <div class="govuk-grid-column-two-thirds">
 
     <h1 class="govuk-heading-l">{{ title }} (BTMS)</h1>
-    <p class="govuk-body">Prototype index. Start with V7.5. Earlier versions are kept for reference.</p>
 
     <h2 class="govuk-heading-m" id="v7-2">Level 3 matching</h2>
     <p class="govuk-body">
-      (October 2026)
+      (November 2026)
       <strong class="govuk-tag govuk-tag--blue">In progress</strong>
     </p>
     <ul class="govuk-list govuk-list--bullet app-prototype-index__list">
       {{ prototypeLink(
+        '/mvp/v7-6/25GBDJRJCC9G1PKAR0/no-matches',
+        'V7.6: No matches page updates',
+        'A simpler No matches page: one line per item with a short reason tag, and each matching level is its own row that opens and closes. Matched levels are quieter, levels that were not checked are hidden, and the Level 3 table includes the commodity code.',
+        updated='27 November 2026'
+      ) }}
+      {{ prototypeLink(
         '/mvp/v7-5/25GBDJRJCC9G1PKAR0',
         'V7.5: No match labels and tooltips',
-        'Updates column headers to be more solution agnostic, for example CHED reference is now Document reference. The same pattern has been applied to the individual tooltips.'
-      ) }}
-      {{ prototypeLink(
-        '/mvp/v7-4/25GBDJRJCC9G1PKAR0',
-        'V7.4: No match standalone page version 3',
-        'V7.3 with a shorter, generic tooltip message: the declared quantity or weight and the reference it does not match.'
-      ) }}
-      {{ prototypeLink(
-        '/mvp/v7-3/25GBDJRJCC9G1PKAR0',
-        'V7.3: No match standalone page version 2',
-        'A new layout that shows all 3 levels of matching for each item. Links in tooltips now highlight the linked lines. The No matches tab includes 16 dummy items to show filtering at scale.'
-      ) }}
-      {{ prototypeLink(
-        '/mvp/v7-2/25GBK7T2LQ9V4XNAR3',
-        'V7.2: No match standalone page version 1',
-        'Shows every no match on its own tab, so users can see them all on one page.'
-      ) }}
-      {{ prototypeLink(
-        '/mvp/v7-1/vrn-search/flowers-declaration-details-tabs?q=25GBDJRJCC9G1PKAR0',
-        'V7.1: Error details page',
-        'A standalone page you can only open from the tooltip. Hover over 708.5 on OTHER FLOWERS, then select View details.'
+        'Updates column headers to be more solution agnostic, for example CHED reference is now Document reference. The same pattern has been applied to the individual tooltips.',
+        updated='20 November 2026'
       ) }}
     </ul>
+
+    <details class="govuk-details">
+      <summary class="govuk-details__summary">
+        <span class="govuk-details__summary-text">Previous level 3 matching prototypes</span>
+      </summary>
+      <div class="govuk-details__text">
+        <ul class="govuk-list govuk-list--bullet app-prototype-index__list">
+        {{ prototypeLink(
+          '/mvp/v7-4/25GBDJRJCC9G1PKAR0',
+          'V7.4: No match standalone page version 3',
+          'V7.3 with a shorter, generic tooltip message: the declared quantity or weight and the reference it does not match.',
+          updated='23 October 2026'
+        ) }}
+        {{ prototypeLink(
+          '/mvp/v7-3/25GBDJRJCC9G1PKAR0',
+          'V7.3: No match standalone page version 2',
+          'A new layout that shows all 3 levels of matching for each item. Links in tooltips now highlight the linked lines. The No matches tab includes 16 dummy items to show filtering at scale.',
+          updated='16 October 2026'
+        ) }}
+        {{ prototypeLink(
+          '/mvp/v7-2/25GBK7T2LQ9V4XNAR3',
+          'V7.2: No match standalone page version 1',
+          'Shows every no match on its own tab, so users can see them all on one page.',
+          updated='16 October 2026'
+        ) }}
+        {{ prototypeLink(
+          '/mvp/v7-1/vrn-search/flowers-declaration-details-tabs?q=25GBDJRJCC9G1PKAR0',
+          'V7.1: Error details page',
+          'A standalone page you can only open from the tooltip. Hover over 708.5 on OTHER FLOWERS, then select View details.',
+          updated='16 October 2026'
+        ) }}
+        </ul>
+      </div>
+    </details>
 
     <h2 class="govuk-heading-m" id="sign-out">Sign out</h2>
     <p class="govuk-body">
@@ -77,7 +100,8 @@
       {{ prototypeLink(
         '/mvp/v7-2/sign-out',
         'Signed out banner',
-        'Sign out now goes straight to How do you want to sign in? with a Signed out banner, so there is no separate signed out page. This works across all BTMS versions.'
+        'Sign out now goes straight to How do you want to sign in? with a Signed out banner, so there is no separate signed out page. This works across all BTMS versions.',
+        updated='6 November 2026'
       ) }}
     </ul>
 

@@ -675,3 +675,175 @@
   display: block;
   margin-top: govuk-spacing(1);
 }
+
+// V7.6: Level 3 table has a Commodity code column, so 5 columns
+.v7-6 .level-check__table--reconcile {
+  th:nth-child(1), td:nth-child(1) { width: 29%; }
+  th:nth-child(2), td:nth-child(2) { width: 12%; }
+  th:nth-child(3), td:nth-child(3) { width: 18%; }
+  th:nth-child(4), td:nth-child(4) { width: 23%; }
+  th:nth-child(5), td:nth-child(5) { width: 18%; }
+}
+
+// V7.6: rounded chevron (as on the design canvas) for the cards and the level rows.
+// The cards keep their #toggleArrow element and its fa-chevron-up / fa-chevron-down classes,
+// so the existing open and close script still works; only the drawing changes.
+$app-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 9l7 7 7-7'/%3E%3C/svg%3E");
+
+.v7-6 {
+  #toggleArrow,
+  .app-chevron {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    font-size: 0;
+    background-color: currentColor;
+    -webkit-mask: $app-chevron center / 20px 20px no-repeat;
+    mask: $app-chevron center / 20px 20px no-repeat;
+  }
+
+  #toggleArrow {
+    color: $govuk-link-colour;
+  }
+
+  #toggleArrow::before {
+    content: none !important; // hide the Font Awesome glyph
+  }
+
+  #toggleArrow.fa-chevron-up,
+  .level-check__expander[open] .app-chevron {
+    transform: rotate(180deg);
+  }
+
+  // Each level is its own expandable row (like the cards).
+  // One line: Level N | name | tag in fixed columns, chevron on the right.
+  // Matched levels start closed, the failing level starts open, Not checked has nothing to open.
+  .level-check__expander > summary {
+    display: block;
+    list-style: none;
+    cursor: pointer;
+  }
+
+  .level-check__expander > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .level-check__row:hover .level-check__name {
+    text-decoration: underline;
+  }
+
+  .level-check__row:focus-visible {
+    outline: 3px solid $govuk-focus-colour;
+    outline-offset: 0;
+    box-shadow: 0 4px 0 $govuk-focus-text-colour;
+  }
+
+  .level-check .level-check__label {
+    display: grid;
+    grid-template-columns: 4rem 11rem 1fr 24px;
+    grid-template-areas: "level name tag chev";
+    align-items: center;
+    column-gap: 0;
+    margin: 0;
+  }
+
+  .level-check .level-check__level {
+    grid-area: level;
+    @include govuk-font($size: 16);
+    color: $govuk-secondary-text-colour;
+    margin: 0;
+  }
+
+  .level-check .level-check__name { grid-area: name; }
+
+  // Stronger than the V7.4 rule that pushes tags to the right edge
+  .level-check .level-check__label .level-check__tag {
+    grid-area: tag;
+    justify-self: start !important;
+  }
+
+  .level-check__chevron {
+    grid-area: chev;
+    display: flex;
+    justify-content: center;
+    color: $govuk-link-colour;
+  }
+
+  .level-check__body {
+    padding-top: govuk-spacing(1);
+  }
+}
+
+// V7.6: card header on one line, like the level rows: "Item 2" | OTHER FLOWERS | reason tag.
+// The same 4rem + 11rem columns, so the reason tag lines up with the level tags below.
+.v7-6 .no-match-card[data-reason] .no-match-card__header {
+  grid-template-columns: calc(15rem - #{govuk-spacing(3)}) 1fr; // allow for the header's column gap
+  align-items: center;
+}
+
+.v7-6 .no-match-card[data-reason] .no-match-card__title {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  align-items: baseline;
+}
+
+.v7-6 .level-card__item {
+  display: inline;
+  @include govuk-font($size: 16);
+  color: $govuk-secondary-text-colour;
+  margin: 0;
+}
+
+.v7-6 .no-match-card[data-reason] .no-match-card__header > .govuk-tag {
+  margin-bottom: 0;
+}
+
+// V7.6: lines between the levels use the same light grey as the card and table borders
+.v7-6 .level-check {
+  border-bottom-color: #dbdbdb;
+}
+
+// V7.6 card and level layout, from the design canvas ("Option: item number only"):
+// - card title "2. OTHER FLOWERS": number and name in one 16px bold style, never wrapping
+// - wider name column (14rem) so the reason tag and the level tags start at the same point
+// - matched levels quieter (regular weight, secondary grey); only the failing level is bold
+// - level chevrons in a 40px column so they sit under the card's own chevron
+.v7-6 .no-match-card[data-reason] .no-match-card__header {
+  grid-template-columns: calc(18rem - #{govuk-spacing(3)}) 1fr;
+  min-height: 0;
+  padding-top: govuk-spacing(3);
+  padding-bottom: govuk-spacing(3);
+}
+
+.v7-6 .no-match-card[data-reason] .no-match-card__title {
+  grid-template-columns: auto 1fr;
+  margin: 0;
+  @include govuk-font($size: 16, $weight: bold);
+  white-space: nowrap;
+}
+
+.v7-6 .no-match-card[data-reason] .no-match-card__title .level-card__item {
+  justify-self: start;
+  padding-right: 8px;
+  font-size: inherit;
+  font-weight: inherit;
+  color: inherit;
+}
+
+.v7-6 .level-check .level-check__label {
+  grid-template-columns: 4rem 14rem 1fr 40px;
+}
+
+.v7-6 .level-check__chevron {
+  width: 40px;
+}
+
+.v7-6 .level-check--pass .level-check__name {
+  font-weight: 400;
+  color: $govuk-secondary-text-colour;
+}
+
+.v7-6 .level-check__body {
+  padding-top: 12px;
+}
