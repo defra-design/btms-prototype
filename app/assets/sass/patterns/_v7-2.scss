@@ -847,3 +847,8 @@ $app-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' 
 .v7-6 .level-check__body {
   padding-top: 12px;
 }
+
+// V7.6: smaller Clear filters link on the No matches page
+.v7-6 .level-filters__clear {
+  font-size: 16px;
+}
