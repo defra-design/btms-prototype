@@ -40,9 +40,9 @@
         <label class="govuk-label" for="nm-reason">Reason</label>
         <select class="govuk-select" id="nm-reason">
           <option value="all" selected>Show all</option>
-          <option value="ched-not-found">Level 1: CHED not found</option>
-          <option value="commodity-code">Level 2: Incorrect commodity code</option>
-          <option value="quantity">Level 3: Incorrect quantity or weight</option>
+          <option value="ched-not-found">Level 1: Document reference</option>
+          <option value="commodity-code">Level 2: Commodity code</option>
+          <option value="quantity">Level 3: Quantity or weight</option>
         </select>
       </div>
       <div class="govuk-form-group">
@@ -78,10 +78,10 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966596</strong></p>
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966544</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966596</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966544</strong></p>
             </div>
           </details>
         </div>
@@ -102,18 +102,18 @@
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
           <table class="govuk-table data-table level-check__table level-check__table--reconcile">
-            <caption class="govuk-visually-hidden">CHED items making up the total</caption>
+            <caption class="govuk-visually-hidden">Document items making up the total</caption>
             <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
             <tbody class="govuk-table__body">
             <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
             <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">2</td><td class="govuk-table__cell">0603197090</td><td class="govuk-table__cell">OTHER FLOWERS</td><td class="govuk-table__cell govuk-table__cell--numeric">708.5</td></tr>
-            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">CHEDs</th></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Documents</th></tr>
             <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966596</td><td class="govuk-table__cell">30</td><td class="govuk-table__cell">0603197090</td><td class="govuk-table__cell">Gypsophila sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">325.5</td></tr>
             <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966596</td><td class="govuk-table__cell">31</td><td class="govuk-table__cell">0603197090</td><td class="govuk-table__cell">Hypericum sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">96</td></tr>
             <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966596</td><td class="govuk-table__cell">32</td><td class="govuk-table__cell">0603197090</td><td class="govuk-table__cell">Solidago sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">120</td></tr>
-            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966544</td><td class="govuk-table__cell">1</td><td class="govuk-table__cell">0603197090</td><td class="govuk-table__cell">Eryngium sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">168</td></tr>
-            <tr class="govuk-table__row level-check__total"><th scope="row" class="govuk-table__header" colspan="4">CHED total</th><td class="govuk-table__cell govuk-table__cell--numeric">709.5</td></tr>
-            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">1 more on CHEDs</td></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966544</td><td class="govuk-table__cell">1</td><td class="govuk-table__cell">0603197090</td><td class="govuk-table__cell">Eryngium sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">166</td></tr>
+            <tr class="govuk-table__row level-check__total"><th scope="row" class="govuk-table__header" colspan="4">Document total</th><td class="govuk-table__cell govuk-table__cell--numeric">707.5</td></tr>
+            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">1 more on MRN</td></tr>
             </tbody>
           </table>
             </div>
@@ -141,9 +141,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966544</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966544</strong></p>
             </div>
           </details>
         </div>
@@ -164,14 +164,14 @@
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
           <table class="govuk-table data-table level-check__table level-check__table--reconcile">
-            <caption class="govuk-visually-hidden">CHED item for this commodity code</caption>
+            <caption class="govuk-visually-hidden">Document item for this commodity code</caption>
             <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
             <tbody class="govuk-table__body">
             <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
             <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">3</td><td class="govuk-table__cell">0603197010</td><td class="govuk-table__cell">STATICE</td><td class="govuk-table__cell govuk-table__cell--numeric">250</td></tr>
-            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">CHED</th></tr>
-            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966544</td><td class="govuk-table__cell">5</td><td class="govuk-table__cell">0603197010</td><td class="govuk-table__cell">Limonium sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">260</td></tr>
-            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">10 more on CHED</td></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Document</th></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966544</td><td class="govuk-table__cell">5</td><td class="govuk-table__cell">0603197010</td><td class="govuk-table__cell">Limonium sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">240</td></tr>
+            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">10 more on MRN</td></tr>
             </tbody>
           </table>
             </div>
@@ -199,9 +199,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966596</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966596</strong></p>
             </div>
           </details>
         </div>
@@ -222,12 +222,12 @@
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
           <table class="govuk-table data-table level-check__table level-check__table--reconcile">
-            <caption class="govuk-visually-hidden">CHED item for this commodity code</caption>
+            <caption class="govuk-visually-hidden">Document item for this commodity code</caption>
             <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
             <tbody class="govuk-table__body">
             <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
             <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">6</td><td class="govuk-table__cell">0603140000</td><td class="govuk-table__cell">CHRYSANTHEMUM</td><td class="govuk-table__cell govuk-table__cell--numeric">2143</td></tr>
-            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">CHED</th></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Document</th></tr>
             <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966596</td><td class="govuk-table__cell">34</td><td class="govuk-table__cell">0603140000</td><td class="govuk-table__cell">Chrysanthemum sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">2138</td></tr>
             <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">5 more on MRN</td></tr>
             </tbody>
@@ -244,7 +244,7 @@
     <div class="container govuk-body">
       <div class="no-match-card__header">
         <h4 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Item </span>9.</span> TULIPS</h4>
-        <strong class="govuk-tag govuk-tag--red">CHED not found</strong>
+        <strong class="govuk-tag govuk-tag--red">Document reference</strong>
       </div>
       <div class="toggle-wrapper">
         <div id="toggleArrowContainer" aria-label="Show or hide item 9, TULIPS">
@@ -257,10 +257,10 @@
       <li class="level-check level-check--fail">
         <div class="level-check__content">
           <details class="level-check__expander" open>
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary"><strong>GBCHD2025.6966999</strong> cannot be found in IPAFFS.</p>
-          <p class="level-check__summary">Check the reference is correct, or that the CHED has been submitted.</p>
+          <p class="level-check__summary"><strong>GBCHD2025.6966999</strong> cannot be found.</p>
+          <p class="level-check__summary">Check the document reference is correct on the customs declaration <strong>25GBDJRJCC9G1PKAR0</strong>.</p>
             </div>
           </details>
         </div>
@@ -286,9 +286,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966544</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966544</strong></p>
             </div>
           </details>
         </div>
@@ -298,7 +298,7 @@
           <details class="level-check__expander" open>
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 2</span><span class="level-check__name">Commodity code</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">Commodity code <strong>0603198000</strong> cannot be found in IPAFFS.</p>
+          <p class="level-check__summary">Commodity code <strong>0603198000</strong> cannot be found on the document reference <strong>GBCHD2025.6966544</strong>.</p>
           <p class="level-check__summary">Check that the code is correct.</p>
             </div>
           </details>
@@ -325,9 +325,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966596</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966596</strong></p>
             </div>
           </details>
         </div>
@@ -348,12 +348,12 @@
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
           <table class="govuk-table data-table level-check__table level-check__table--reconcile">
-            <caption class="govuk-visually-hidden">CHED item for this commodity code</caption>
+            <caption class="govuk-visually-hidden">Document item for this commodity code</caption>
             <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
             <tbody class="govuk-table__body">
             <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
             <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">11</td><td class="govuk-table__cell">0603199010</td><td class="govuk-table__cell">ALSTROEMERIA</td><td class="govuk-table__cell govuk-table__cell--numeric">200</td></tr>
-            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">CHED</th></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Document</th></tr>
             <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966596</td><td class="govuk-table__cell">40</td><td class="govuk-table__cell">0603199010</td><td class="govuk-table__cell">Alstroemeria sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">198</td></tr>
             <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">2 more on MRN</td></tr>
             </tbody>
@@ -370,7 +370,7 @@
     <div class="container govuk-body">
       <div class="no-match-card__header">
         <h4 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Item </span>12.</span> FREESIA</h4>
-        <strong class="govuk-tag govuk-tag--red">CHED not found</strong>
+        <strong class="govuk-tag govuk-tag--red">Document reference</strong>
       </div>
       <div class="toggle-wrapper">
         <div id="toggleArrowContainer" aria-label="Show or hide item 12, FREESIA">
@@ -383,10 +383,10 @@
       <li class="level-check level-check--fail">
         <div class="level-check__content">
           <details class="level-check__expander" open>
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary"><strong>GBCHD2025.6907001</strong> cannot be found in IPAFFS.</p>
-          <p class="level-check__summary">Check the reference is correct, or that the CHED has been submitted.</p>
+          <p class="level-check__summary"><strong>GBCHD2025.6907001</strong> cannot be found.</p>
+          <p class="level-check__summary">Check the document reference is correct on the customs declaration <strong>25GBDJRJCC9G1PKAR0</strong>.</p>
             </div>
           </details>
         </div>
@@ -412,9 +412,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966610</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966610</strong></p>
             </div>
           </details>
         </div>
@@ -435,12 +435,12 @@
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
           <table class="govuk-table data-table level-check__table level-check__table--reconcile">
-            <caption class="govuk-visually-hidden">CHED item for this commodity code</caption>
+            <caption class="govuk-visually-hidden">Document item for this commodity code</caption>
             <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
             <tbody class="govuk-table__body">
             <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
             <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">13</td><td class="govuk-table__cell">0603199020</td><td class="govuk-table__cell">LISIANTHUS</td><td class="govuk-table__cell govuk-table__cell--numeric">274</td></tr>
-            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">CHED</th></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Document</th></tr>
             <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966610</td><td class="govuk-table__cell">42</td><td class="govuk-table__cell">0603199020</td><td class="govuk-table__cell">Eustoma sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">264</td></tr>
             <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">10 more on MRN</td></tr>
             </tbody>
@@ -470,9 +470,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966655</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966655</strong></p>
             </div>
           </details>
         </div>
@@ -482,7 +482,7 @@
           <details class="level-check__expander" open>
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 2</span><span class="level-check__name">Commodity code</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">Commodity code <strong>0603196000</strong> cannot be found in IPAFFS.</p>
+          <p class="level-check__summary">Commodity code <strong>0603196000</strong> cannot be found on the document reference <strong>GBCHD2025.6966655</strong>.</p>
           <p class="level-check__summary">Check that the code is correct.</p>
             </div>
           </details>
@@ -496,7 +496,7 @@
     <div class="container govuk-body">
       <div class="no-match-card__header">
         <h4 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Item </span>15.</span> RANUNCULUS</h4>
-        <strong class="govuk-tag govuk-tag--red">CHED not found</strong>
+        <strong class="govuk-tag govuk-tag--red">Document reference</strong>
       </div>
       <div class="toggle-wrapper">
         <div id="toggleArrowContainer" aria-label="Show or hide item 15, RANUNCULUS">
@@ -509,10 +509,10 @@
       <li class="level-check level-check--fail">
         <div class="level-check__content">
           <details class="level-check__expander" open>
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary"><strong>GBCHD2025.6907004</strong> cannot be found in IPAFFS.</p>
-          <p class="level-check__summary">Check the reference is correct, or that the CHED has been submitted.</p>
+          <p class="level-check__summary"><strong>GBCHD2025.6907004</strong> cannot be found.</p>
+          <p class="level-check__summary">Check the document reference is correct on the customs declaration <strong>25GBDJRJCC9G1PKAR0</strong>.</p>
             </div>
           </details>
         </div>
@@ -538,9 +538,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966544</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966544</strong></p>
             </div>
           </details>
         </div>
@@ -550,7 +550,7 @@
           <details class="level-check__expander" open>
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 2</span><span class="level-check__name">Commodity code</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">Commodity code <strong>0603191100</strong> cannot be found in IPAFFS.</p>
+          <p class="level-check__summary">Commodity code <strong>0603191100</strong> cannot be found on the document reference <strong>GBCHD2025.6966544</strong>.</p>
           <p class="level-check__summary">Check that the code is correct.</p>
             </div>
           </details>
@@ -577,9 +577,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966610</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966610</strong></p>
             </div>
           </details>
         </div>
@@ -600,12 +600,12 @@
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
           <table class="govuk-table data-table level-check__table level-check__table--reconcile">
-            <caption class="govuk-visually-hidden">CHED item for this commodity code</caption>
+            <caption class="govuk-visually-hidden">Document item for this commodity code</caption>
             <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
             <tbody class="govuk-table__body">
             <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
             <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">17</td><td class="govuk-table__cell">0603199030</td><td class="govuk-table__cell">SUNFLOWERS</td><td class="govuk-table__cell govuk-table__cell--numeric">422</td></tr>
-            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">CHED</th></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Document</th></tr>
             <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966610</td><td class="govuk-table__cell">46</td><td class="govuk-table__cell">0603199030</td><td class="govuk-table__cell">Helianthus sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">417</td></tr>
             <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">5 more on MRN</td></tr>
             </tbody>
@@ -635,9 +635,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966655</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966655</strong></p>
             </div>
           </details>
         </div>
@@ -658,14 +658,14 @@
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
           <table class="govuk-table data-table level-check__table level-check__table--reconcile">
-            <caption class="govuk-visually-hidden">CHED item for this commodity code</caption>
+            <caption class="govuk-visually-hidden">Document item for this commodity code</caption>
             <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
             <tbody class="govuk-table__body">
             <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
             <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">18</td><td class="govuk-table__cell">0603199040</td><td class="govuk-table__cell">HYDRANGEA</td><td class="govuk-table__cell govuk-table__cell--numeric">459</td></tr>
-            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">CHED</th></tr>
-            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966655</td><td class="govuk-table__cell">47</td><td class="govuk-table__cell">0603199040</td><td class="govuk-table__cell">Hydrangea sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">469</td></tr>
-            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">10 more on CHED</td></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Document</th></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966655</td><td class="govuk-table__cell">47</td><td class="govuk-table__cell">0603199040</td><td class="govuk-table__cell">Hydrangea sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">449</td></tr>
+            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">10 more on MRN</td></tr>
             </tbody>
           </table>
             </div>
@@ -693,9 +693,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966596</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966596</strong></p>
             </div>
           </details>
         </div>
@@ -705,7 +705,7 @@
           <details class="level-check__expander" open>
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 2</span><span class="level-check__name">Commodity code</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">Commodity code <strong>0603199300</strong> cannot be found in IPAFFS.</p>
+          <p class="level-check__summary">Commodity code <strong>0603199300</strong> cannot be found on the document reference <strong>GBCHD2025.6966596</strong>.</p>
           <p class="level-check__summary">Check that the code is correct.</p>
             </div>
           </details>
@@ -732,9 +732,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966544</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966544</strong></p>
             </div>
           </details>
         </div>
@@ -755,14 +755,14 @@
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
           <table class="govuk-table data-table level-check__table level-check__table--reconcile">
-            <caption class="govuk-visually-hidden">CHED item for this commodity code</caption>
+            <caption class="govuk-visually-hidden">Document item for this commodity code</caption>
             <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
             <tbody class="govuk-table__body">
             <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
             <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">20</td><td class="govuk-table__cell">0603199050</td><td class="govuk-table__cell">STOCKS</td><td class="govuk-table__cell govuk-table__cell--numeric">533</td></tr>
-            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">CHED</th></tr>
-            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966544</td><td class="govuk-table__cell">49</td><td class="govuk-table__cell">0603199050</td><td class="govuk-table__cell">Matthiola sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">536</td></tr>
-            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">3 more on CHED</td></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Document</th></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966544</td><td class="govuk-table__cell">49</td><td class="govuk-table__cell">0603199050</td><td class="govuk-table__cell">Matthiola sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">530</td></tr>
+            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">3 more on MRN</td></tr>
             </tbody>
           </table>
             </div>
@@ -790,9 +790,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966610</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966610</strong></p>
             </div>
           </details>
         </div>
@@ -813,12 +813,12 @@
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
           <table class="govuk-table data-table level-check__table level-check__table--reconcile">
-            <caption class="govuk-visually-hidden">CHED item for this commodity code</caption>
+            <caption class="govuk-visually-hidden">Document item for this commodity code</caption>
             <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
             <tbody class="govuk-table__body">
             <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
             <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">21</td><td class="govuk-table__cell">0603199060</td><td class="govuk-table__cell">SWEET WILLIAM</td><td class="govuk-table__cell govuk-table__cell--numeric">570</td></tr>
-            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">CHED</th></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Document</th></tr>
             <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966610</td><td class="govuk-table__cell">50</td><td class="govuk-table__cell">0603199060</td><td class="govuk-table__cell">Dianthus barbatus</td><td class="govuk-table__cell govuk-table__cell--numeric">568</td></tr>
             <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">2 more on MRN</td></tr>
             </tbody>
@@ -848,9 +848,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966655</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966655</strong></p>
             </div>
           </details>
         </div>
@@ -871,14 +871,14 @@
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
           <table class="govuk-table data-table level-check__table level-check__table--reconcile">
-            <caption class="govuk-visually-hidden">CHED item for this commodity code</caption>
+            <caption class="govuk-visually-hidden">Document item for this commodity code</caption>
             <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
             <tbody class="govuk-table__body">
             <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
             <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">22</td><td class="govuk-table__cell">0603199070</td><td class="govuk-table__cell">IRIS</td><td class="govuk-table__cell govuk-table__cell--numeric">607</td></tr>
-            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">CHED</th></tr>
-            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966655</td><td class="govuk-table__cell">51</td><td class="govuk-table__cell">0603199070</td><td class="govuk-table__cell">Iris sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">612</td></tr>
-            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">5 more on CHED</td></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Document</th></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966655</td><td class="govuk-table__cell">51</td><td class="govuk-table__cell">0603199070</td><td class="govuk-table__cell">Iris sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">602</td></tr>
+            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">5 more on MRN</td></tr>
             </tbody>
           </table>
             </div>
@@ -893,7 +893,7 @@
     <div class="container govuk-body">
       <div class="no-match-card__header">
         <h4 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Item </span>23.</span> ASTER</h4>
-        <strong class="govuk-tag govuk-tag--red">CHED not found</strong>
+        <strong class="govuk-tag govuk-tag--red">Document reference</strong>
       </div>
       <div class="toggle-wrapper">
         <div id="toggleArrowContainer" aria-label="Show or hide item 23, ASTER">
@@ -906,10 +906,10 @@
       <li class="level-check level-check--fail">
         <div class="level-check__content">
           <details class="level-check__expander" open>
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary"><strong>GBCHD2025.6907012</strong> cannot be found in IPAFFS.</p>
-          <p class="level-check__summary">Check the reference is correct, or that the CHED has been submitted.</p>
+          <p class="level-check__summary"><strong>GBCHD2025.6907012</strong> cannot be found.</p>
+          <p class="level-check__summary">Check the document reference is correct on the customs declaration <strong>25GBDJRJCC9G1PKAR0</strong>.</p>
             </div>
           </details>
         </div>
@@ -935,9 +935,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966544</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966544</strong></p>
             </div>
           </details>
         </div>
@@ -958,14 +958,14 @@
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
           <table class="govuk-table data-table level-check__table level-check__table--reconcile">
-            <caption class="govuk-visually-hidden">CHED item for this commodity code</caption>
+            <caption class="govuk-visually-hidden">Document item for this commodity code</caption>
             <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
             <tbody class="govuk-table__body">
             <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
             <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">24</td><td class="govuk-table__cell">0603199080</td><td class="govuk-table__cell">CALLA LILIES</td><td class="govuk-table__cell govuk-table__cell--numeric">681</td></tr>
-            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">CHED</th></tr>
-            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966544</td><td class="govuk-table__cell">53</td><td class="govuk-table__cell">0603199080</td><td class="govuk-table__cell">Zantedeschia sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">682</td></tr>
-            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">1 more on CHED</td></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Document</th></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966544</td><td class="govuk-table__cell">53</td><td class="govuk-table__cell">0603199080</td><td class="govuk-table__cell">Zantedeschia sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">680</td></tr>
+            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">1 more on MRN</td></tr>
             </tbody>
           </table>
             </div>
@@ -993,9 +993,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966610</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966610</strong></p>
             </div>
           </details>
         </div>
@@ -1016,12 +1016,12 @@
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
           <table class="govuk-table data-table level-check__table level-check__table--reconcile">
-            <caption class="govuk-visually-hidden">CHED item for this commodity code</caption>
+            <caption class="govuk-visually-hidden">Document item for this commodity code</caption>
             <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
             <tbody class="govuk-table__body">
             <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
             <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">25</td><td class="govuk-table__cell">0603199095</td><td class="govuk-table__cell">PROTEA</td><td class="govuk-table__cell govuk-table__cell--numeric">718</td></tr>
-            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">CHED</th></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Document</th></tr>
             <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966610</td><td class="govuk-table__cell">54</td><td class="govuk-table__cell">0603199095</td><td class="govuk-table__cell">Protea sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">715</td></tr>
             <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">3 more on MRN</td></tr>
             </tbody>
@@ -1051,9 +1051,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966655</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966655</strong></p>
             </div>
           </details>
         </div>
@@ -1063,7 +1063,7 @@
           <details class="level-check__expander" open>
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 2</span><span class="level-check__name">Commodity code</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">Commodity code <strong>0603191200</strong> cannot be found in IPAFFS.</p>
+          <p class="level-check__summary">Commodity code <strong>0603191200</strong> cannot be found on the document reference <strong>GBCHD2025.6966655</strong>.</p>
           <p class="level-check__summary">Check that the code is correct.</p>
             </div>
           </details>
@@ -1098,9 +1098,9 @@
       <li class="level-check level-check--pass">
         <div class="level-check__content">
           <details class="level-check__expander">
-            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">CHED reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
-          <p class="level-check__summary">CHED reference <strong>GBCHD2025.6966544</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966544</strong></p>
             </div>
           </details>
         </div>
@@ -1121,14 +1121,14 @@
             <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
             <div class="level-check__body">
           <table class="govuk-table data-table level-check__table level-check__table--reconcile">
-            <caption class="govuk-visually-hidden">CHED item for this commodity code</caption>
+            <caption class="govuk-visually-hidden">Document item for this commodity code</caption>
             <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
             <tbody class="govuk-table__body">
             <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
             <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBN3W8KD5TQ2PAR6</td><td class="govuk-table__cell">2</td><td class="govuk-table__cell">0603197050</td><td class="govuk-table__cell">DAHLIAS</td><td class="govuk-table__cell govuk-table__cell--numeric">80</td></tr>
-            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">CHED</th></tr>
-            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966544</td><td class="govuk-table__cell">6</td><td class="govuk-table__cell">0603197050</td><td class="govuk-table__cell">Dahlia sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">86</td></tr>
-            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">6 more on CHED</td></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Document</th></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966544</td><td class="govuk-table__cell">6</td><td class="govuk-table__cell">0603197050</td><td class="govuk-table__cell">Dahlia sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">74</td></tr>
+            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header" colspan="4">Difference</th><td class="govuk-table__cell govuk-table__cell--numeric">6 more on MRN</td></tr>
             </tbody>
           </table>
             </div>

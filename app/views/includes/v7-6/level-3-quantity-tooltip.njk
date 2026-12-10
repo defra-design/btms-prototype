@@ -1,5 +1,5 @@
 {# Version 3: generic quantity or weight tooltip. Same arguments as the v7-2 macro so the tables do not change. #}
-{% macro level3QuantityTooltip(displayQty, commodityCode, chedRef, mrnQty, chedQty, difference, detailsHref, multiChed=false, tooltipTitle="Incorrect quantity or weight", chedItems=[]) %}
+{% macro level3QuantityTooltip(displayQty, commodityCode, chedRef, mrnQty, chedQty, difference, detailsHref, multiChed=false, tooltipTitle="Quantity or weight", chedItems=[]) %}
   {% set refs = chedRef.split(' and ') %}
   <span class="matching-view__today">{{ displayQty }}</span>
   <span class="matching-view__level-3">

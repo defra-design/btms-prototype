@@ -5,7 +5,7 @@
 {% set chedRef2 = 'GBCHD2025.6966544' %}
 {% set chedPpRef = 'CHEDPP.GB.2025.6966596' %}
 {% set otherFlowersCommodityCode = '0603197090' %}
-{% set otherFlowersChedQty = '709.5' %}
+{% set otherFlowersChedQty = '707.5' %}
 <tbody class="govuk-table__body">
   <tr class="match PHSI release">
     <td class="govuk-table__cell">1</td>
@@ -23,7 +23,7 @@
     <td class="govuk-table__cell">OTHER FLOWERS</td>
     <td class="govuk-table__cell">
       {% set detailsHref = '/mvp/v7-6/25GBDJRJCC9G1PKAR0/no-matches#item-2'  %}
-      {{ level3QuantityTooltip('708.5', otherFlowersCommodityCode, chedRef ~ ' and ' ~ chedRef2, '708.5', otherFlowersChedQty, '1 more on CHEDs', detailsHref, true, 'Incorrect quantity or weight', ['30, 31 and 32', '1']) }}
+      {{ level3QuantityTooltip('708.5', otherFlowersCommodityCode, chedRef ~ ' and ' ~ chedRef2, '708.5', otherFlowersChedQty, '1 more on MRN', detailsHref, true, 'Quantity or weight', ['30, 31 and 32', '1']) }}
     </td>
     <td class="govuk-table__cell split">{{ chedRef }}</td>
     <td class="govuk-table__cell split">
@@ -34,7 +34,7 @@
     <td class="govuk-table__cell decision split">
       <ul class="govuk-list">
         <li class="PHSI matching-view__today">Release - Inspection complete</li>
-        <li class="PHSI matching-view__level-3">No match - Incorrect quantity or weight</li>
+        <li class="PHSI matching-view__level-3">No match - Quantity or weight</li>
       </ul>
     </td>
   </tr>
@@ -52,7 +52,7 @@
     <td class="govuk-table__cell decision">
       <ul class="govuk-list">
         <li class="PHSI matching-view__today">Release - Inspection complete</li>
-        <li class="PHSI matching-view__level-3">No match - Incorrect quantity or weight</li>
+        <li class="PHSI matching-view__level-3">No match - Quantity or weight</li>
       </ul>
     </td>
   </tr>
@@ -61,7 +61,7 @@
     <td class="govuk-table__cell">0603197010</td>
     <td class="govuk-table__cell">STATICE</td>
     <td class="govuk-table__cell">
-      {{ level3QuantityTooltip('250', '0603197010', chedRef2, '250', '260', '10 more on CHED', '/mvp/v7-6/25GBDJRJCC9G1PKAR0/no-matches#item-3', false, 'Incorrect quantity or weight', ['5']) }}
+      {{ level3QuantityTooltip('250', '0603197010', chedRef2, '250', '240', '10 more on MRN', '/mvp/v7-6/25GBDJRJCC9G1PKAR0/no-matches#item-3', false, 'Quantity or weight', ['5']) }}
     </td>
     <td class="govuk-table__cell">{{ chedRef2 }}</td>
     <td class="govuk-table__cell">
@@ -72,7 +72,7 @@
     <td class="govuk-table__cell decision">
       <ul class="govuk-list">
         <li class="PHSI matching-view__today">Release - Inspection complete</li>
-        <li class="PHSI matching-view__level-3">No match - Incorrect quantity or weight</li>
+        <li class="PHSI matching-view__level-3">No match - Quantity or weight</li>
       </ul>
     </td>
   </tr>
@@ -92,7 +92,7 @@
     <td class="govuk-table__cell">CHRYSANTHEMUM</td>
     <td class="govuk-table__cell">
       {% set chrysDetailsHref = '/mvp/v7-6/25GBDJRJCC9G1PKAR0/no-matches#item-6'  %}
-      {{ level3QuantityTooltip('2143', '0603140000', chedRef, '2143', '2138', '5 more on MRN', chrysDetailsHref, false, 'Incorrect quantity or weight', ['34']) }}
+      {{ level3QuantityTooltip('2143', '0603140000', chedRef, '2143', '2138', '5 more on MRN', chrysDetailsHref, false, 'Quantity or weight', ['34']) }}
     </td>
     <td class="govuk-table__cell">{{ chedRef }}</td>
     <td class="govuk-table__cell">
@@ -103,7 +103,7 @@
     <td class="govuk-table__cell decision">
       <ul class="govuk-list">
         <li class="PHSI matching-view__today">Release - Inspection complete</li>
-        <li class="PHSI matching-view__level-3">No match - Incorrect quantity or weight</li>
+        <li class="PHSI matching-view__level-3">No match - Quantity or weight</li>
       </ul>
     </td>
   </tr>
@@ -138,7 +138,7 @@
     <td class="govuk-table__cell">
       <span class="tooltiplink error" tabindex="0">{{ missingChedRef }}</span>
       <span class="tooltip tooltip--level-3">
-        <strong class="tooltip--level-3__title">CHED not found</strong>
+        <strong class="tooltip--level-3__title">Document reference</strong>
         <p class="tooltip--level-3__intro">Document reference <strong>{{ missingChedRef }}</strong> cannot be found. Check the reference is correct.</p>
         <p class="tooltip--level-3__details"><a class="govuk-link" href="{{ tulipsDetailsHref }}">View details</a></p>
       </span>
@@ -147,7 +147,7 @@
     <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
     <td class="govuk-table__cell decision">
       <ul class="govuk-list">
-        <li class="PHSI">No match - CHED not found</li>
+        <li class="PHSI">No match - Document reference</li>
       </ul>
     </td>
   </tr>
@@ -158,7 +158,7 @@
     <td class="govuk-table__cell">
       <span class="tooltiplink error" tabindex="0">0603198000</span>
       <span class="tooltip tooltip--level-3">
-        <strong class="tooltip--level-3__title">Incorrect commodity code</strong>
+        <strong class="tooltip--level-3__title">Commodity code</strong>
         <p class="tooltip--level-3__intro">Commodity code <strong>0603198000</strong> cannot be found. Check that the commodity code is correct.</p>
         <p class="tooltip--level-3__details"><a class="govuk-link" href="{{ gerberasDetailsHref }}">View details</a></p>
       </span>
@@ -170,7 +170,7 @@
     <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
     <td class="govuk-table__cell decision">
       <ul class="govuk-list">
-        <li class="PHSI">No match - Incorrect commodity code</li>
+        <li class="PHSI">No match - Commodity code</li>
       </ul>
     </td>
   </tr>
