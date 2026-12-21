@@ -14,15 +14,3 @@
   </span>
 {% endmacro %}
 
-{# V7.7: quantity or weight is compared per commodity code. The line items with the same code are added together. #}
-{% macro groupQuantityTooltip(displayQty, items, commodityCode, mrnTotal, docTotal, detailsHref) %}
-  <span class="matching-view__today">{{ displayQty }}</span>
-  <span class="matching-view__level-3">
-    <span class="tooltiplink error" tabindex="0">{{ displayQty }}</span>
-    <span class="tooltip tooltip--level-3">
-      <strong class="tooltip--level-3__title">Quantity or weight</strong>
-      <p class="tooltip--level-3__intro">{{ items }} with commodity code <strong>{{ commodityCode }}</strong> add up to <strong>{{ mrnTotal }}</strong>. The document total is <strong>{{ docTotal }}</strong>.</p>
-      <p class="tooltip--level-3__details"><a class="govuk-link" href="{{ detailsHref }}">View details</a></p>
-    </span>
-  </span>
-{% endmacro %}

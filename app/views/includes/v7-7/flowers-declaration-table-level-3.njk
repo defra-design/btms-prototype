@@ -1,5 +1,5 @@
 {# V7.7: line items that share a commodity code, some on different documents. Quantity or weight is compared per commodity code. #}
-{% from "includes/v7-7/level-3-quantity-tooltip.njk" import groupQuantityTooltip %}
+{% from "includes/v7-7/level-3-quantity-tooltip.njk" import level3QuantityTooltip %}
 <tbody class="govuk-table__body">
   <tr class="match PHSI release">
     <td class="govuk-table__cell">1</td>
@@ -16,7 +16,7 @@
     <td class="govuk-table__cell">0603197090</td>
     <td class="govuk-table__cell">OTHER FLOWERS</td>
     <td class="govuk-table__cell">
-      {{ groupQuantityTooltip('240', 'Line items 2 and 7', '0603197090', '550', '541.5', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603197090') }}
+      {{ level3QuantityTooltip('240', '0603197090', 'GBCHD2025.6966596', '240', '', '', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603197090') }}
     </td>
     <td class="govuk-table__cell">GBCHD2025.6966596</td>
     <td class="govuk-table__cell">
@@ -36,7 +36,7 @@
     <td class="govuk-table__cell">0603197010</td>
     <td class="govuk-table__cell">STATICE</td>
     <td class="govuk-table__cell">
-      {{ groupQuantityTooltip('250', 'Line item 3', '0603197010', '250', '240', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603197010') }}
+      {{ level3QuantityTooltip('250', '0603197010', 'GBCHD2025.6966544', '250', '', '', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603197010') }}
     </td>
     <td class="govuk-table__cell">GBCHD2025.6966544</td>
     <td class="govuk-table__cell">
@@ -60,8 +60,8 @@
       <span class="tooltiplink error" tabindex="0">GBCHD2025.6966999</span>
       <span class="tooltip tooltip--level-3">
         <strong class="tooltip--level-3__title">Document reference</strong>
-        <p class="tooltip--level-3__intro"><strong>GBCHD2025.6966999</strong> cannot be found. Check the document reference is correct on the customs declaration <strong>25GBDJRJCC9G1PKAR0</strong>.</p>
-        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#item-4">View details</a></p>
+        <p class="tooltip--level-3__intro">Document reference <strong>GBCHD2025.6966999</strong> cannot be found. Check the reference is correct.</p>
+        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#level1-0603199000">View details</a></p>
       </span>
     </td>
     <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">No</strong></td>
@@ -83,7 +83,7 @@
     <td class="govuk-table__cell">0603140000</td>
     <td class="govuk-table__cell">CHRYSANTHEMUM</td>
     <td class="govuk-table__cell">
-      {{ groupQuantityTooltip('1200', 'Line items 6 and 9', '0603140000', '2143', '2138', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603140000') }}
+      {{ level3QuantityTooltip('1200', '0603140000', 'GBCHD2025.6966596', '1200', '', '', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603140000') }}
     </td>
     <td class="govuk-table__cell">GBCHD2025.6966596</td>
     <td class="govuk-table__cell">
@@ -103,7 +103,7 @@
     <td class="govuk-table__cell">0603197090</td>
     <td class="govuk-table__cell">OTHER FLOWERS</td>
     <td class="govuk-table__cell">
-      {{ groupQuantityTooltip('310', 'Line items 2 and 7', '0603197090', '550', '541.5', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603197090') }}
+      {{ level3QuantityTooltip('310', '0603197090', 'GBCHD2025.6966596', '310', '', '', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603197090') }}
     </td>
     <td class="govuk-table__cell">GBCHD2025.6966596</td>
     <td class="govuk-table__cell">
@@ -127,8 +127,8 @@
       <span class="tooltiplink error" tabindex="0">GBCHD2025.6907012</span>
       <span class="tooltip tooltip--level-3">
         <strong class="tooltip--level-3__title">Document reference</strong>
-        <p class="tooltip--level-3__intro"><strong>GBCHD2025.6907012</strong> cannot be found. Check the document reference is correct on the customs declaration <strong>25GBDJRJCC9G1PKAR0</strong>.</p>
-        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#item-8">View details</a></p>
+        <p class="tooltip--level-3__intro">Document reference <strong>GBCHD2025.6907012</strong> cannot be found. Check the reference is correct.</p>
+        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#level1-0603197090">View details</a></p>
       </span>
     </td>
     <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">No</strong></td>
@@ -140,7 +140,7 @@
     <td class="govuk-table__cell">0603140000</td>
     <td class="govuk-table__cell">CHRYSANTHEMUM</td>
     <td class="govuk-table__cell">
-      {{ groupQuantityTooltip('943', 'Line items 6 and 9', '0603140000', '2143', '2138', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603140000') }}
+      {{ level3QuantityTooltip('943', '0603140000', 'GBCHD2025.6966610', '943', '', '', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603140000') }}
     </td>
     <td class="govuk-table__cell">GBCHD2025.6966610</td>
     <td class="govuk-table__cell">
@@ -161,8 +161,8 @@
       <span class="tooltiplink error" tabindex="0">0603198000</span>
       <span class="tooltip tooltip--level-3">
         <strong class="tooltip--level-3__title">Commodity code</strong>
-        <p class="tooltip--level-3__intro">Commodity code <strong>0603198000</strong> cannot be found on the document reference <strong>GBCHD2025.6966544</strong>. Check that the code is correct.</p>
-        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#item-10">View details</a></p>
+        <p class="tooltip--level-3__intro">Commodity code <strong>0603198000</strong> cannot be found. Check that the commodity code is correct.</p>
+        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#level2-0603198000">View details</a></p>
       </span>
     </td>
     <td class="govuk-table__cell">GERBERAS</td>
@@ -178,8 +178,8 @@
       <span class="tooltiplink error" tabindex="0">0603197090</span>
       <span class="tooltip tooltip--level-3">
         <strong class="tooltip--level-3__title">Commodity code</strong>
-        <p class="tooltip--level-3__intro">Commodity code <strong>0603197090</strong> cannot be found on the document reference <strong>GBCHD2025.6966610</strong>. Check that the code is correct.</p>
-        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#item-11">View details</a></p>
+        <p class="tooltip--level-3__intro">Commodity code <strong>0603197090</strong> cannot be found. Check that the commodity code is correct.</p>
+        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#level2-0603197090">View details</a></p>
       </span>
     </td>
     <td class="govuk-table__cell">OTHER FLOWERS</td>
@@ -205,8 +205,8 @@
       <span class="tooltiplink error" tabindex="0">0603150000</span>
       <span class="tooltip tooltip--level-3">
         <strong class="tooltip--level-3__title">Commodity code</strong>
-        <p class="tooltip--level-3__intro">Commodity code <strong>0603150000</strong> cannot be found on the document reference <strong>GBCHD2025.6966610</strong>. Check that the code is correct.</p>
-        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#item-13">View details</a></p>
+        <p class="tooltip--level-3__intro">Commodity code <strong>0603150000</strong> cannot be found. Check that the commodity code is correct.</p>
+        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#level2-0603150000">View details</a></p>
       </span>
     </td>
     <td class="govuk-table__cell">LILIES</td>
@@ -222,8 +222,8 @@
       <span class="tooltiplink error" tabindex="0">0603150000</span>
       <span class="tooltip tooltip--level-3">
         <strong class="tooltip--level-3__title">Commodity code</strong>
-        <p class="tooltip--level-3__intro">Commodity code <strong>0603150000</strong> cannot be found on the document reference <strong>GBCHD2025.6966655</strong>. Check that the code is correct.</p>
-        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#item-14">View details</a></p>
+        <p class="tooltip--level-3__intro">Commodity code <strong>0603150000</strong> cannot be found. Check that the commodity code is correct.</p>
+        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#level2-0603150000">View details</a></p>
       </span>
     </td>
     <td class="govuk-table__cell">LILIES</td>

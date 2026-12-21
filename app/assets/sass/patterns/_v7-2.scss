@@ -877,3 +877,40 @@ $app-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' 
   font-weight: $govuk-font-weight-regular;
   margin-left: govuk-spacing(4);
 }
+
+// V7.7: every card is a commodity code. Code in bold, description underneath, item count lined up with the level tags.
+.v7-7 .no-match-card[data-reason].no-match-card--group .no-match-card__title {
+  display: flex;
+  flex-direction: column;
+  white-space: normal;
+}
+.v7-7 .no-match-card__desc {
+  @include govuk-font($size: 14);
+  color: $govuk-secondary-text-colour;
+  margin-top: 2px;
+}
+.v7-7 .no-match-card__header > .no-match-card__count {
+  justify-self: start;
+}
+
+.v7-7 .level-check__table.v7-7-table {
+  table-layout: fixed;
+  width: 100%;
+}
+.v7-7 .v7-7-table th:nth-child(1) { width: 13%; }
+.v7-7 .v7-7-table th:nth-child(2) { width: 20%; }
+.v7-7 .v7-7-table th:nth-child(3) { width: 29%; }
+.v7-7 .v7-7-table th:nth-child(4) { width: 20%; }
+.v7-7 .v7-7-table th:nth-child(5) { width: 18%; }
+.v7-7 .v7-7-table td,
+.v7-7 .v7-7-table th {
+  overflow-wrap: anywhere;
+}
+.v7-7 .v7-7-table .level-check__section th {
+  overflow-wrap: normal;
+}
+.v7-7 .v7-7-table .level-check__total th,
+.v7-7 .v7-7-table .level-check__result th {
+  overflow-wrap: normal;
+  white-space: nowrap;
+}
