@@ -1,0 +1,626 @@
+{# V7.7: copy of V7.6, for commodity grouping #}
+{# V7.7 No matches: levels 1 and 2 are shown per line item. Level 3 adds up line items with the same commodity code, across documents. #}
+{% extends "layouts/forms.html" %}
+{% set signedIn = 'true' %}
+{% set fullWidth = true %}
+{% set hideButton = true %}
+{% set breadcrumb = true %}
+{% set showSubheader = true %}
+{% set subHeader = 'Showing result for' %}
+{% set title = '25GBDJRJCC9G1PKAR0' %}
+{% set bodyClasses = 'mrn accordion v4 v7-2 nm-v3 v7-5 v7-6 v7-7' %}
+{% set hideBackLink = true %}
+{% set showMenu = true %}
+{% set searchLinkHref = '/mvp/v7-2/search' %}
+{% set menu = true %}
+{% set tabBase = '/mvp/v7-7' %}
+{% set activeTab = 'no-matches' %}
+{% set showLevel3Tab = false %}
+
+{% block form %}
+
+<div class="govuk-tabs govuk-tabs--link-tabs">
+  {% include 'includes/v7-7/tabs.njk' %}
+
+  <div class="govuk-tabs__panel" id="no-matches">
+  <div class="govuk-grid-row"><div class="govuk-grid-column-three-quarters">{# version 3: narrower so the cards are easier to read #}
+    <h2 class="govuk-heading-m sectionHeader">No matches (14)</h2>
+
+    <div class="inline-form-group level-filters">
+      <div class="govuk-form-group">
+        <label class="govuk-label" for="nm-mrn">MRN</label>
+        <select class="govuk-select" id="nm-mrn">
+          <option value="all" selected>Show all</option>
+          <option value="25GBDJRJCC9G1PKAR0">25GBDJRJCC9G1PKAR0</option>
+          <option value="25GBN3W8KD5TQ2PAR6">25GBN3W8KD5TQ2PAR6</option>
+        </select>
+      </div>
+      <div class="govuk-form-group">
+        <label class="govuk-label" for="nm-reason">Reason for no match</label>
+        <select class="govuk-select" id="nm-reason">
+          <option value="all" selected>Show all</option>
+          <option value="ched-not-found">Level 1: Document reference</option>
+          <option value="commodity-code">Level 2: Commodity code</option>
+          <option value="quantity">Level 3: Quantity or weight</option>
+        </select>
+      </div>
+      <div class="govuk-form-group">
+        <a href="#" class="clear-filter level-filters__clear" hidden>Clear filters</a>
+      </div>
+    </div>
+
+    <div class="level-results-bar">
+      <p class="govuk-visually-hidden level-results-bar__count" aria-live="polite">Showing 10 of 10 that do not match</p>
+    </div>
+
+  <section class="no-match-group" data-mrn="25GBDJRJCC9G1PKAR0" aria-labelledby="group-25GBDJRJCC9G1PKAR0">
+    <div class="no-match-group__header">
+      <h3 class="govuk-heading-s no-match-group__heading" id="group-25GBDJRJCC9G1PKAR0">MRN 25GBDJRJCC9G1PKAR0</h3>
+      <button type="button" class="no-match-toggle-all">Open all<span class="govuk-visually-hidden"> items for MRN 25GBDJRJCC9G1PKAR0</span></button>
+    </div>
+  <div class="no-match-level" data-level="1">
+    <h4 class="no-match-level__heading"><span class="no-match-level__number">Level 1</span> Document reference</h4>
+  <div class="ched-container toggle-area no-match-card" data-mrn="25GBDJRJCC9G1PKAR0" id="item-4" data-target="levels-item-4" data-collapsed="true"
+       data-reason="ched-not-found" data-ched="GBCHD2025.6966999">
+    <div class="container govuk-body">
+      <div class="no-match-card__header">
+        <h5 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Item </span>4.</span> TULIPS</h5>
+      </div>
+      <div class="toggle-wrapper">
+        <div id="toggleArrowContainer" aria-label="Show or hide item 4, TULIPS">
+          <i id="toggleArrow" class="fas"></i>
+        </div>
+      </div>
+    </div>
+    <div id="levels-item-4" class="commodity-table level-card__body">
+      <ol class="level-checks">
+      <li class="level-check level-check--fail">
+        <div class="level-check__content">
+          <details class="level-check__expander" open>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary"><strong>GBCHD2025.6966999</strong> cannot be found.</p>
+          <p class="level-check__summary">Check the document reference is correct on the customs declaration <strong>25GBDJRJCC9G1PKAR0</strong>.</p>
+            </div>
+          </details>
+        </div>
+      </li>
+      </ol>
+    </div>
+  </div>
+  <div class="ched-container toggle-area no-match-card" data-mrn="25GBDJRJCC9G1PKAR0" id="item-8" data-target="levels-item-8" data-collapsed="true"
+       data-reason="ched-not-found" data-ched="GBCHD2025.6907012">
+    <div class="container govuk-body">
+      <div class="no-match-card__header">
+        <h5 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Item </span>8.</span> OTHER FLOWERS</h5>
+      </div>
+      <div class="toggle-wrapper">
+        <div id="toggleArrowContainer" aria-label="Show or hide item 8, OTHER FLOWERS">
+          <i id="toggleArrow" class="fas"></i>
+        </div>
+      </div>
+    </div>
+    <div id="levels-item-8" class="commodity-table level-card__body">
+      <ol class="level-checks">
+      <li class="level-check level-check--fail">
+        <div class="level-check__content">
+          <details class="level-check__expander" open>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary"><strong>GBCHD2025.6907012</strong> cannot be found.</p>
+          <p class="level-check__summary">Check the document reference is correct on the customs declaration <strong>25GBDJRJCC9G1PKAR0</strong>.</p>
+            </div>
+          </details>
+        </div>
+      </li>
+      </ol>
+    </div>
+  </div>
+  </div>
+  <div class="no-match-level" data-level="2">
+    <h4 class="no-match-level__heading"><span class="no-match-level__number">Level 2</span> Commodity code</h4>
+  <div class="ched-container toggle-area no-match-card" data-mrn="25GBDJRJCC9G1PKAR0" id="item-10" data-target="levels-item-10" data-collapsed="true"
+       data-reason="commodity-code" data-ched="GBCHD2025.6966544">
+    <div class="container govuk-body">
+      <div class="no-match-card__header">
+        <h5 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Item </span>10.</span> GERBERAS</h5>
+      </div>
+      <div class="toggle-wrapper">
+        <div id="toggleArrowContainer" aria-label="Show or hide item 10, GERBERAS">
+          <i id="toggleArrow" class="fas"></i>
+        </div>
+      </div>
+    </div>
+    <div id="levels-item-10" class="commodity-table level-card__body">
+      <ol class="level-checks">
+      <li class="level-check level-check--pass">
+        <div class="level-check__content">
+          <details class="level-check__expander">
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966544</strong></p>
+            </div>
+          </details>
+        </div>
+      </li>
+      <li class="level-check level-check--fail">
+        <div class="level-check__content">
+          <details class="level-check__expander" open>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 2</span><span class="level-check__name">Commodity code</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Commodity code <strong>0603198000</strong> cannot be found on the document reference <strong>GBCHD2025.6966544</strong>.</p>
+          <p class="level-check__summary">Check that the code is correct.</p>
+            </div>
+          </details>
+        </div>
+      </li>
+      </ol>
+    </div>
+  </div>
+  <div class="ched-container toggle-area no-match-card" data-mrn="25GBDJRJCC9G1PKAR0" id="item-11" data-target="levels-item-11" data-collapsed="true"
+       data-reason="commodity-code" data-ched="GBCHD2025.6966610">
+    <div class="container govuk-body">
+      <div class="no-match-card__header">
+        <h5 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Item </span>11.</span> OTHER FLOWERS</h5>
+      </div>
+      <div class="toggle-wrapper">
+        <div id="toggleArrowContainer" aria-label="Show or hide item 11, OTHER FLOWERS">
+          <i id="toggleArrow" class="fas"></i>
+        </div>
+      </div>
+    </div>
+    <div id="levels-item-11" class="commodity-table level-card__body">
+      <ol class="level-checks">
+      <li class="level-check level-check--pass">
+        <div class="level-check__content">
+          <details class="level-check__expander">
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966610</strong></p>
+            </div>
+          </details>
+        </div>
+      </li>
+      <li class="level-check level-check--fail">
+        <div class="level-check__content">
+          <details class="level-check__expander" open>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 2</span><span class="level-check__name">Commodity code</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Commodity code <strong>0603197090</strong> cannot be found on the document reference <strong>GBCHD2025.6966610</strong>.</p>
+          <p class="level-check__summary">Check that the code is correct.</p>
+            </div>
+          </details>
+        </div>
+      </li>
+      </ol>
+    </div>
+  </div>
+  <div class="ched-container toggle-area no-match-card" data-mrn="25GBDJRJCC9G1PKAR0" id="item-13" data-target="levels-item-13" data-collapsed="true"
+       data-reason="commodity-code" data-ched="GBCHD2025.6966610">
+    <div class="container govuk-body">
+      <div class="no-match-card__header">
+        <h5 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Item </span>13.</span> LILIES</h5>
+      </div>
+      <div class="toggle-wrapper">
+        <div id="toggleArrowContainer" aria-label="Show or hide item 13, LILIES">
+          <i id="toggleArrow" class="fas"></i>
+        </div>
+      </div>
+    </div>
+    <div id="levels-item-13" class="commodity-table level-card__body">
+      <ol class="level-checks">
+      <li class="level-check level-check--pass">
+        <div class="level-check__content">
+          <details class="level-check__expander">
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966610</strong></p>
+            </div>
+          </details>
+        </div>
+      </li>
+      <li class="level-check level-check--fail">
+        <div class="level-check__content">
+          <details class="level-check__expander" open>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 2</span><span class="level-check__name">Commodity code</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Commodity code <strong>0603150000</strong> cannot be found on the document reference <strong>GBCHD2025.6966610</strong>.</p>
+          <p class="level-check__summary">Check that the code is correct.</p>
+            </div>
+          </details>
+        </div>
+      </li>
+      </ol>
+    </div>
+  </div>
+  <div class="ched-container toggle-area no-match-card" data-mrn="25GBDJRJCC9G1PKAR0" id="item-14" data-target="levels-item-14" data-collapsed="true"
+       data-reason="commodity-code" data-ched="GBCHD2025.6966655">
+    <div class="container govuk-body">
+      <div class="no-match-card__header">
+        <h5 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Item </span>14.</span> LILIES</h5>
+      </div>
+      <div class="toggle-wrapper">
+        <div id="toggleArrowContainer" aria-label="Show or hide item 14, LILIES">
+          <i id="toggleArrow" class="fas"></i>
+        </div>
+      </div>
+    </div>
+    <div id="levels-item-14" class="commodity-table level-card__body">
+      <ol class="level-checks">
+      <li class="level-check level-check--pass">
+        <div class="level-check__content">
+          <details class="level-check__expander">
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966655</strong></p>
+            </div>
+          </details>
+        </div>
+      </li>
+      <li class="level-check level-check--fail">
+        <div class="level-check__content">
+          <details class="level-check__expander" open>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 2</span><span class="level-check__name">Commodity code</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Commodity code <strong>0603150000</strong> cannot be found on the document reference <strong>GBCHD2025.6966655</strong>.</p>
+          <p class="level-check__summary">Check that the code is correct.</p>
+            </div>
+          </details>
+        </div>
+      </li>
+      </ol>
+    </div>
+  </div>
+  </div>
+  <div class="no-match-level" data-level="3">
+    <h4 class="no-match-level__heading"><span class="no-match-level__number">Level 3</span> Quantity or weight</h4>
+  <div class="ched-container toggle-area no-match-card" data-mrn="25GBDJRJCC9G1PKAR0" id="group-0603140000" data-target="levels-group-0603140000" data-collapsed="true"
+       data-reason="quantity" data-ched="GBCHD2025.6966596 GBCHD2025.6966610">
+    <div class="container govuk-body">
+      <div class="no-match-card__header">
+        <h5 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Commodity code </span>0603140000</span><span class="no-match-card__items">Items 6 and 9</span></h5>
+      </div>
+      <div class="toggle-wrapper">
+        <div id="toggleArrowContainer" aria-label="Show or hide commodity code 0603140000, items 6 and 9">
+          <i id="toggleArrow" class="fas"></i>
+        </div>
+      </div>
+    </div>
+    <div id="levels-group-0603140000" class="commodity-table level-card__body">
+      <ol class="level-checks">
+      <li class="level-check level-check--pass">
+        <div class="level-check__content">
+          <details class="level-check__expander">
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966596</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966610</strong></p>
+            </div>
+          </details>
+        </div>
+      </li>
+      <li class="level-check level-check--pass">
+        <div class="level-check__content">
+          <details class="level-check__expander">
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 2</span><span class="level-check__name">Commodity code</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Commodity code <strong>0603140000</strong></p>
+            </div>
+          </details>
+        </div>
+      </li>
+      <li class="level-check level-check--fail">
+        <div class="level-check__content">
+          <details class="level-check__expander" open>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <table class="govuk-table data-table level-check__table level-check__table--reconcile">
+            <caption class="govuk-visually-hidden">MRN items and document lines with commodity code 0603140000</caption>
+            <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
+            <tbody class="govuk-table__body">
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
+            <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">6</td><td class="govuk-table__cell">0603140000</td><td class="govuk-table__cell">CHRYSANTHEMUM</td><td class="govuk-table__cell govuk-table__cell--numeric">1200</td></tr>
+            <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">9</td><td class="govuk-table__cell">0603140000</td><td class="govuk-table__cell">CHRYSANTHEMUM</td><td class="govuk-table__cell govuk-table__cell--numeric">943</td></tr>
+            <tr class="govuk-table__row level-check__total"><th scope="row" class="govuk-table__header">MRN total</th><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell govuk-table__cell--numeric">2143</td></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Documents</th></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966596</td><td class="govuk-table__cell">34</td><td class="govuk-table__cell">0603140000</td><td class="govuk-table__cell">Chrysanthemum sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">1100</td></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966610</td><td class="govuk-table__cell">1</td><td class="govuk-table__cell">0603140000</td><td class="govuk-table__cell">Chrysanthemum sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">1038</td></tr>
+            <tr class="govuk-table__row level-check__total"><th scope="row" class="govuk-table__header">Document total</th><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell govuk-table__cell--numeric">2138</td></tr>
+            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header">Difference</th><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell govuk-table__cell--numeric">5 more on MRN</td></tr>
+            </tbody>
+          </table>
+            </div>
+          </details>
+        </div>
+      </li>
+      </ol>
+    </div>
+  </div>
+  <div class="ched-container toggle-area no-match-card" data-mrn="25GBDJRJCC9G1PKAR0" id="group-0603197010" data-target="levels-group-0603197010" data-collapsed="true"
+       data-reason="quantity" data-ched="GBCHD2025.6966544">
+    <div class="container govuk-body">
+      <div class="no-match-card__header">
+        <h5 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Commodity code </span>0603197010</span><span class="no-match-card__items">Item 3</span></h5>
+      </div>
+      <div class="toggle-wrapper">
+        <div id="toggleArrowContainer" aria-label="Show or hide commodity code 0603197010, item 3">
+          <i id="toggleArrow" class="fas"></i>
+        </div>
+      </div>
+    </div>
+    <div id="levels-group-0603197010" class="commodity-table level-card__body">
+      <ol class="level-checks">
+      <li class="level-check level-check--pass">
+        <div class="level-check__content">
+          <details class="level-check__expander">
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966544</strong></p>
+            </div>
+          </details>
+        </div>
+      </li>
+      <li class="level-check level-check--pass">
+        <div class="level-check__content">
+          <details class="level-check__expander">
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 2</span><span class="level-check__name">Commodity code</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Commodity code <strong>0603197010</strong></p>
+            </div>
+          </details>
+        </div>
+      </li>
+      <li class="level-check level-check--fail">
+        <div class="level-check__content">
+          <details class="level-check__expander" open>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <table class="govuk-table data-table level-check__table level-check__table--reconcile">
+            <caption class="govuk-visually-hidden">MRN items and document lines with commodity code 0603197010</caption>
+            <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
+            <tbody class="govuk-table__body">
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
+            <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">3</td><td class="govuk-table__cell">0603197010</td><td class="govuk-table__cell">STATICE</td><td class="govuk-table__cell govuk-table__cell--numeric">250</td></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Document</th></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966544</td><td class="govuk-table__cell">5</td><td class="govuk-table__cell">0603197010</td><td class="govuk-table__cell">Limonium sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">240</td></tr>
+            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header">Difference</th><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell govuk-table__cell--numeric">10 more on MRN</td></tr>
+            </tbody>
+          </table>
+            </div>
+          </details>
+        </div>
+      </li>
+      </ol>
+    </div>
+  </div>
+  <div class="ched-container toggle-area no-match-card" data-mrn="25GBDJRJCC9G1PKAR0" id="group-0603197090" data-target="levels-group-0603197090" data-collapsed="true"
+       data-reason="quantity" data-ched="GBCHD2025.6966596">
+    <div class="container govuk-body">
+      <div class="no-match-card__header">
+        <h5 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Commodity code </span>0603197090</span><span class="no-match-card__items">Items 2 and 7</span></h5>
+      </div>
+      <div class="toggle-wrapper">
+        <div id="toggleArrowContainer" aria-label="Show or hide commodity code 0603197090, items 2 and 7">
+          <i id="toggleArrow" class="fas"></i>
+        </div>
+      </div>
+    </div>
+    <div id="levels-group-0603197090" class="commodity-table level-card__body">
+      <ol class="level-checks">
+      <li class="level-check level-check--pass">
+        <div class="level-check__content">
+          <details class="level-check__expander">
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966596</strong></p>
+            </div>
+          </details>
+        </div>
+      </li>
+      <li class="level-check level-check--pass">
+        <div class="level-check__content">
+          <details class="level-check__expander">
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 2</span><span class="level-check__name">Commodity code</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Commodity code <strong>0603197090</strong></p>
+            </div>
+          </details>
+        </div>
+      </li>
+      <li class="level-check level-check--fail">
+        <div class="level-check__content">
+          <details class="level-check__expander" open>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <table class="govuk-table data-table level-check__table level-check__table--reconcile">
+            <caption class="govuk-visually-hidden">MRN items and document lines with commodity code 0603197090</caption>
+            <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
+            <tbody class="govuk-table__body">
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
+            <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">2</td><td class="govuk-table__cell">0603197090</td><td class="govuk-table__cell">OTHER FLOWERS</td><td class="govuk-table__cell govuk-table__cell--numeric">240</td></tr>
+            <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBDJRJCC9G1PKAR0</td><td class="govuk-table__cell">7</td><td class="govuk-table__cell">0603197090</td><td class="govuk-table__cell">OTHER FLOWERS</td><td class="govuk-table__cell govuk-table__cell--numeric">310</td></tr>
+            <tr class="govuk-table__row level-check__total"><th scope="row" class="govuk-table__header">MRN total</th><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell govuk-table__cell--numeric">550</td></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Documents</th></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966596</td><td class="govuk-table__cell">30</td><td class="govuk-table__cell">0603197090</td><td class="govuk-table__cell">Gypsophila sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">325.5</td></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966596</td><td class="govuk-table__cell">31</td><td class="govuk-table__cell">0603197090</td><td class="govuk-table__cell">Hypericum sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">96</td></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966596</td><td class="govuk-table__cell">32</td><td class="govuk-table__cell">0603197090</td><td class="govuk-table__cell">Solidago sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">120</td></tr>
+            <tr class="govuk-table__row level-check__total"><th scope="row" class="govuk-table__header">Document total</th><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell govuk-table__cell--numeric">541.5</td></tr>
+            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header">Difference</th><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell govuk-table__cell--numeric">8.5 more on MRN</td></tr>
+            </tbody>
+          </table>
+            </div>
+          </details>
+        </div>
+      </li>
+      </ol>
+    </div>
+  </div>
+  </div>
+  </section>
+
+  <section class="no-match-group" data-mrn="25GBN3W8KD5TQ2PAR6" aria-labelledby="group-25GBN3W8KD5TQ2PAR6">
+    <div class="no-match-group__header">
+      <h3 class="govuk-heading-s no-match-group__heading" id="group-25GBN3W8KD5TQ2PAR6">MRN 25GBN3W8KD5TQ2PAR6</h3>
+      <button type="button" class="no-match-toggle-all">Open all<span class="govuk-visually-hidden"> items for MRN 25GBN3W8KD5TQ2PAR6</span></button>
+    </div>
+  <div class="no-match-level" data-level="3">
+    <h4 class="no-match-level__heading"><span class="no-match-level__number">Level 3</span> Quantity or weight</h4>
+  <div class="ched-container toggle-area no-match-card" data-mrn="25GBN3W8KD5TQ2PAR6" id="mrn-25GBN3W8KD5TQ2PAR6-group-0603197050" data-target="levels-mrn-25GBN3W8KD5TQ2PAR6-group-0603197050" data-collapsed="true"
+       data-reason="quantity" data-ched="GBCHD2025.6966544 GBCHD2025.6966655">
+    <div class="container govuk-body">
+      <div class="no-match-card__header">
+        <h5 class="no-match-card__title"><span class="level-card__item"><span class="govuk-visually-hidden">Commodity code </span>0603197050</span><span class="no-match-card__items">Items 2 and 3</span></h5>
+      </div>
+      <div class="toggle-wrapper">
+        <div id="toggleArrowContainer" aria-label="Show or hide commodity code 0603197050, items 2 and 3">
+          <i id="toggleArrow" class="fas"></i>
+        </div>
+      </div>
+    </div>
+    <div id="levels-mrn-25GBN3W8KD5TQ2PAR6-group-0603197050" class="commodity-table level-card__body">
+      <ol class="level-checks">
+      <li class="level-check level-check--pass">
+        <div class="level-check__content">
+          <details class="level-check__expander">
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 1</span><span class="level-check__name">Document reference</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966544</strong></p>
+          <p class="level-check__summary">Document reference <strong>GBCHD2025.6966655</strong></p>
+            </div>
+          </details>
+        </div>
+      </li>
+      <li class="level-check level-check--pass">
+        <div class="level-check__content">
+          <details class="level-check__expander">
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 2</span><span class="level-check__name">Commodity code</span><strong class="govuk-tag govuk-tag--green level-check__tag">Match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <p class="level-check__summary">Commodity code <strong>0603197050</strong></p>
+            </div>
+          </details>
+        </div>
+      </li>
+      <li class="level-check level-check--fail">
+        <div class="level-check__content">
+          <details class="level-check__expander" open>
+            <summary class="level-check__row"><span class="level-check__label"><span class="level-check__level">Level 3</span><span class="level-check__name">Quantity / Weight</span><strong class="govuk-tag govuk-tag--red level-check__tag">No match</strong><span class="level-check__chevron"><span class="app-chevron" aria-hidden="true"></span></span></span></summary>
+            <div class="level-check__body">
+          <table class="govuk-table data-table level-check__table level-check__table--reconcile">
+            <caption class="govuk-visually-hidden">MRN items and document lines with commodity code 0603197050</caption>
+            <thead class="govuk-table__head"><tr class="govuk-table__row"><th scope="col" class="govuk-table__header">Reference</th><th scope="col" class="govuk-table__header">Item number</th><th scope="col" class="govuk-table__header">Commodity code</th><th scope="col" class="govuk-table__header">Description</th><th scope="col" class="govuk-table__header govuk-table__header--numeric">Quantity / Weight</th></tr></thead>
+            <tbody class="govuk-table__body">
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">MRN</th></tr>
+            <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBN3W8KD5TQ2PAR6</td><td class="govuk-table__cell">2</td><td class="govuk-table__cell">0603197050</td><td class="govuk-table__cell">DAHLIAS</td><td class="govuk-table__cell govuk-table__cell--numeric">80</td></tr>
+            <tr class="govuk-table__row level-check__mrn"><td class="govuk-table__cell">25GBN3W8KD5TQ2PAR6</td><td class="govuk-table__cell">3</td><td class="govuk-table__cell">0603197050</td><td class="govuk-table__cell">DAHLIAS</td><td class="govuk-table__cell govuk-table__cell--numeric">120</td></tr>
+            <tr class="govuk-table__row level-check__total"><th scope="row" class="govuk-table__header">MRN total</th><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell govuk-table__cell--numeric">200</td></tr>
+            <tr class="govuk-table__row level-check__section"><th scope="rowgroup" class="govuk-table__header" colspan="5">Documents</th></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966544</td><td class="govuk-table__cell">6</td><td class="govuk-table__cell">0603197050</td><td class="govuk-table__cell">Dahlia sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">74</td></tr>
+            <tr class="govuk-table__row"><td class="govuk-table__cell">CHEDPP.GB.2025.6966655</td><td class="govuk-table__cell">1</td><td class="govuk-table__cell">0603197050</td><td class="govuk-table__cell">Dahlia sp.</td><td class="govuk-table__cell govuk-table__cell--numeric">120</td></tr>
+            <tr class="govuk-table__row level-check__total"><th scope="row" class="govuk-table__header">Document total</th><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell govuk-table__cell--numeric">194</td></tr>
+            <tr class="govuk-table__row level-check__result"><th scope="row" class="govuk-table__header">Difference</th><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell"></td><td class="govuk-table__cell govuk-table__cell--numeric">6 more on MRN</td></tr>
+            </tbody>
+          </table>
+            </div>
+          </details>
+        </div>
+      </li>
+      </ol>
+    </div>
+  </div>
+  </div>
+  </section>
+
+    <p class="govuk-body level-results-empty" hidden>No items match these filters. <a href="#" class="govuk-link level-filters__clear-inline">Clear filters</a></p>
+  </div></div>
+  </div>
+</div>
+
+<script>
+  window.addEventListener('load', function () {
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.no-match-card'));
+    var mrn = document.getElementById('nm-mrn');
+    var reason = document.getElementById('nm-reason');
+    var groups = Array.prototype.slice.call(document.querySelectorAll('.no-match-group'));
+    var count = document.querySelector('.level-results-bar__count');
+    var empty = document.querySelector('.level-results-empty');
+    var clear = document.querySelector('.level-filters__clear');
+
+    function visible () { return cards.filter(function (c) { return !c.hidden; }); }
+    function toggleOf (c) { return c.querySelector('#toggleArrowContainer'); }
+    function isOpen (c) { return toggleOf(c).getAttribute('aria-expanded') === 'true'; }
+    function setOpen (c, open) { if (isOpen(c) !== open) toggleOf(c).click(); }
+    // One Open all per MRN group, on the group heading row
+    function shownIn (g) { return visible().filter(function (c) { return g.contains(c); }); }
+    function updateToggleAll () {
+      groups.forEach(function (g) {
+        var btn = g.querySelector('.no-match-toggle-all'), shown = shownIn(g);
+        btn.firstChild.nodeValue = shown.length && shown.every(isOpen) ? 'Close all' : 'Open all';
+      });
+    }
+
+    function apply () {
+      var m = mrn.value, r = reason.value;
+      cards.forEach(function (card) {
+        var ok = (m === 'all' || card.dataset.mrn === m) &&
+                 (r === 'all' || card.dataset.reason === r);
+        card.hidden = !ok;
+      });
+      Array.prototype.forEach.call(document.querySelectorAll('.no-match-level'), function (l) {
+        l.hidden = l.querySelectorAll('.no-match-card:not([hidden])').length === 0;
+      });
+      groups.forEach(function (g) {
+        var k = g.querySelectorAll('.no-match-card:not([hidden])').length;
+        g.hidden = k === 0;
+        var gc = g.querySelector('.no-match-group__count'); if (gc) gc.textContent = k + (k === 1 ? ' item does not match' : ' items do not match');
+      });
+      var n = visible().length;
+      count.textContent = 'Showing ' + n + ' of ' + cards.length + ' that do not match';
+      empty.hidden = n !== 0;
+      clear.hidden = m === 'all' && r === 'all';
+      updateToggleAll();
+    }
+
+    function reset (e) {
+      if (e) e.preventDefault();
+      mrn.value = reason.value = 'all';
+      apply();
+    }
+
+    [mrn, reason].forEach(function (s) { s.addEventListener('change', apply); });
+    clear.addEventListener('click', reset);
+    document.querySelector('.level-filters__clear-inline').addEventListener('click', reset);
+
+    groups.forEach(function (g) {
+      g.querySelector('.no-match-toggle-all').addEventListener('click', function () {
+        var shown = shownIn(g), open = !shown.every(isOpen);
+        shown.forEach(function (c) { setOpen(c, open); });
+        updateToggleAll();
+      });
+    });
+    cards.forEach(function (c) { toggleOf(c).addEventListener('click', function () { setTimeout(updateToggleAll, 0); }); });
+
+    function openFromHash () {
+      var card = location.hash && document.querySelector('.no-match-card' + location.hash);
+      if (card) { if (card.hidden) reset(); setOpen(card, true); card.scrollIntoView(); updateToggleAll(); }
+    }
+    window.addEventListener('hashchange', openFromHash);
+    apply();
+    openFromHash();
+  });
+</script>
+
+<script>
+  // The whole card header opens and closes the card, not just the chevron.
+  // The chevron stays the keyboard control (it is the role="button").
+  window.addEventListener('load', function () {
+    document.querySelectorAll('.no-match-card > .container').forEach(function (header) {
+      header.classList.add('no-match-card__toggle-area');
+      header.addEventListener('click', function (e) {
+        if (e.target.closest('#toggleArrowContainer') || e.target.closest('a')) return;
+        header.querySelector('#toggleArrowContainer').click();
+      });
+    });
+  });
+</script>
+
+{% endblock %}

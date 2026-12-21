@@ -1,0 +1,246 @@
+{# V7.7: line items that share a commodity code, some on different documents. Quantity or weight is compared per commodity code. #}
+{% from "includes/v7-7/level-3-quantity-tooltip.njk" import groupQuantityTooltip %}
+<tbody class="govuk-table__body">
+  <tr class="match PHSI release">
+    <td class="govuk-table__cell">1</td>
+    <td class="govuk-table__cell">0603120000</td>
+    <td class="govuk-table__cell">CARNATION</td>
+    <td class="govuk-table__cell">755</td>
+    <td class="govuk-table__cell">GBCHD2025.6966596</td>
+    <td class="govuk-table__cell"><span class="govuk-tag govuk-tag--green">Yes</span></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">Release - Inspection complete</li></ul></td>
+  </tr>
+  <tr class="no-match PHSI release" id="item-2">
+    <td class="govuk-table__cell">2</td>
+    <td class="govuk-table__cell">0603197090</td>
+    <td class="govuk-table__cell">OTHER FLOWERS</td>
+    <td class="govuk-table__cell">
+      {{ groupQuantityTooltip('240', 'Line items 2 and 7', '0603197090', '550', '541.5', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603197090') }}
+    </td>
+    <td class="govuk-table__cell">GBCHD2025.6966596</td>
+    <td class="govuk-table__cell">
+      <span class="matching-view__today"><span class="govuk-tag govuk-tag--green">Yes</span></span>
+      <span class="matching-view__level-3"><strong class="govuk-tag govuk-tag--red">No</strong></span>
+    </td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision">
+      <ul class="govuk-list">
+        <li class="PHSI matching-view__today">Release - Inspection complete</li>
+        <li class="PHSI matching-view__level-3">No match - Quantity or weight</li>
+      </ul>
+    </td>
+  </tr>
+  <tr class="no-match PHSI release" id="item-3">
+    <td class="govuk-table__cell">3</td>
+    <td class="govuk-table__cell">0603197010</td>
+    <td class="govuk-table__cell">STATICE</td>
+    <td class="govuk-table__cell">
+      {{ groupQuantityTooltip('250', 'Line item 3', '0603197010', '250', '240', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603197010') }}
+    </td>
+    <td class="govuk-table__cell">GBCHD2025.6966544</td>
+    <td class="govuk-table__cell">
+      <span class="matching-view__today"><span class="govuk-tag govuk-tag--green">Yes</span></span>
+      <span class="matching-view__level-3"><strong class="govuk-tag govuk-tag--red">No</strong></span>
+    </td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision">
+      <ul class="govuk-list">
+        <li class="PHSI matching-view__today">Release - Inspection complete</li>
+        <li class="PHSI matching-view__level-3">No match - Quantity or weight</li>
+      </ul>
+    </td>
+  </tr>
+  <tr class="no-match PHSI" id="item-4">
+    <td class="govuk-table__cell">4</td>
+    <td class="govuk-table__cell">0603199000</td>
+    <td class="govuk-table__cell">TULIPS</td>
+    <td class="govuk-table__cell">640</td>
+    <td class="govuk-table__cell">
+      <span class="tooltiplink error" tabindex="0">GBCHD2025.6966999</span>
+      <span class="tooltip tooltip--level-3">
+        <strong class="tooltip--level-3__title">Document reference</strong>
+        <p class="tooltip--level-3__intro"><strong>GBCHD2025.6966999</strong> cannot be found. Check the document reference is correct on the customs declaration <strong>25GBDJRJCC9G1PKAR0</strong>.</p>
+        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#item-4">View details</a></p>
+      </span>
+    </td>
+    <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">No</strong></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">No match - Document reference</li></ul></td>
+  </tr>
+  <tr class="match PHSI release">
+    <td class="govuk-table__cell">5</td>
+    <td class="govuk-table__cell">0603110000</td>
+    <td class="govuk-table__cell">ROSE</td>
+    <td class="govuk-table__cell">9032.4</td>
+    <td class="govuk-table__cell">GBCHD2025.6966596</td>
+    <td class="govuk-table__cell"><span class="govuk-tag govuk-tag--green">Yes</span></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">Release - Inspection complete</li></ul></td>
+  </tr>
+  <tr class="no-match PHSI release" id="item-6">
+    <td class="govuk-table__cell">6</td>
+    <td class="govuk-table__cell">0603140000</td>
+    <td class="govuk-table__cell">CHRYSANTHEMUM</td>
+    <td class="govuk-table__cell">
+      {{ groupQuantityTooltip('1200', 'Line items 6 and 9', '0603140000', '2143', '2138', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603140000') }}
+    </td>
+    <td class="govuk-table__cell">GBCHD2025.6966596</td>
+    <td class="govuk-table__cell">
+      <span class="matching-view__today"><span class="govuk-tag govuk-tag--green">Yes</span></span>
+      <span class="matching-view__level-3"><strong class="govuk-tag govuk-tag--red">No</strong></span>
+    </td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision">
+      <ul class="govuk-list">
+        <li class="PHSI matching-view__today">Release - Inspection complete</li>
+        <li class="PHSI matching-view__level-3">No match - Quantity or weight</li>
+      </ul>
+    </td>
+  </tr>
+  <tr class="no-match PHSI release" id="item-7">
+    <td class="govuk-table__cell">7</td>
+    <td class="govuk-table__cell">0603197090</td>
+    <td class="govuk-table__cell">OTHER FLOWERS</td>
+    <td class="govuk-table__cell">
+      {{ groupQuantityTooltip('310', 'Line items 2 and 7', '0603197090', '550', '541.5', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603197090') }}
+    </td>
+    <td class="govuk-table__cell">GBCHD2025.6966596</td>
+    <td class="govuk-table__cell">
+      <span class="matching-view__today"><span class="govuk-tag govuk-tag--green">Yes</span></span>
+      <span class="matching-view__level-3"><strong class="govuk-tag govuk-tag--red">No</strong></span>
+    </td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision">
+      <ul class="govuk-list">
+        <li class="PHSI matching-view__today">Release - Inspection complete</li>
+        <li class="PHSI matching-view__level-3">No match - Quantity or weight</li>
+      </ul>
+    </td>
+  </tr>
+  <tr class="no-match PHSI" id="item-8">
+    <td class="govuk-table__cell">8</td>
+    <td class="govuk-table__cell">0603197090</td>
+    <td class="govuk-table__cell">OTHER FLOWERS</td>
+    <td class="govuk-table__cell">158.5</td>
+    <td class="govuk-table__cell">
+      <span class="tooltiplink error" tabindex="0">GBCHD2025.6907012</span>
+      <span class="tooltip tooltip--level-3">
+        <strong class="tooltip--level-3__title">Document reference</strong>
+        <p class="tooltip--level-3__intro"><strong>GBCHD2025.6907012</strong> cannot be found. Check the document reference is correct on the customs declaration <strong>25GBDJRJCC9G1PKAR0</strong>.</p>
+        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#item-8">View details</a></p>
+      </span>
+    </td>
+    <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">No</strong></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">No match - Document reference</li></ul></td>
+  </tr>
+  <tr class="no-match PHSI release" id="item-9">
+    <td class="govuk-table__cell">9</td>
+    <td class="govuk-table__cell">0603140000</td>
+    <td class="govuk-table__cell">CHRYSANTHEMUM</td>
+    <td class="govuk-table__cell">
+      {{ groupQuantityTooltip('943', 'Line items 6 and 9', '0603140000', '2143', '2138', '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#group-0603140000') }}
+    </td>
+    <td class="govuk-table__cell">GBCHD2025.6966610</td>
+    <td class="govuk-table__cell">
+      <span class="matching-view__today"><span class="govuk-tag govuk-tag--green">Yes</span></span>
+      <span class="matching-view__level-3"><strong class="govuk-tag govuk-tag--red">No</strong></span>
+    </td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision">
+      <ul class="govuk-list">
+        <li class="PHSI matching-view__today">Release - Inspection complete</li>
+        <li class="PHSI matching-view__level-3">No match - Quantity or weight</li>
+      </ul>
+    </td>
+  </tr>
+  <tr class="no-match PHSI" id="item-10">
+    <td class="govuk-table__cell">10</td>
+    <td class="govuk-table__cell">
+      <span class="tooltiplink error" tabindex="0">0603198000</span>
+      <span class="tooltip tooltip--level-3">
+        <strong class="tooltip--level-3__title">Commodity code</strong>
+        <p class="tooltip--level-3__intro">Commodity code <strong>0603198000</strong> cannot be found on the document reference <strong>GBCHD2025.6966544</strong>. Check that the code is correct.</p>
+        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#item-10">View details</a></p>
+      </span>
+    </td>
+    <td class="govuk-table__cell">GERBERAS</td>
+    <td class="govuk-table__cell">310</td>
+    <td class="govuk-table__cell">GBCHD2025.6966544</td>
+    <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">No</strong></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">No match - Commodity code</li></ul></td>
+  </tr>
+  <tr class="no-match PHSI" id="item-11">
+    <td class="govuk-table__cell">11</td>
+    <td class="govuk-table__cell">
+      <span class="tooltiplink error" tabindex="0">0603197090</span>
+      <span class="tooltip tooltip--level-3">
+        <strong class="tooltip--level-3__title">Commodity code</strong>
+        <p class="tooltip--level-3__intro">Commodity code <strong>0603197090</strong> cannot be found on the document reference <strong>GBCHD2025.6966610</strong>. Check that the code is correct.</p>
+        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#item-11">View details</a></p>
+      </span>
+    </td>
+    <td class="govuk-table__cell">OTHER FLOWERS</td>
+    <td class="govuk-table__cell">95</td>
+    <td class="govuk-table__cell">GBCHD2025.6966610</td>
+    <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">No</strong></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">No match - Commodity code</li></ul></td>
+  </tr>
+  <tr class="match PHSI release">
+    <td class="govuk-table__cell">12</td>
+    <td class="govuk-table__cell">0603150000</td>
+    <td class="govuk-table__cell">LILIES</td>
+    <td class="govuk-table__cell">1280</td>
+    <td class="govuk-table__cell">GBCHD2025.6966544</td>
+    <td class="govuk-table__cell"><span class="govuk-tag govuk-tag--green">Yes</span></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">Release - Inspection complete</li></ul></td>
+  </tr>
+  <tr class="no-match PHSI" id="item-13">
+    <td class="govuk-table__cell">13</td>
+    <td class="govuk-table__cell">
+      <span class="tooltiplink error" tabindex="0">0603150000</span>
+      <span class="tooltip tooltip--level-3">
+        <strong class="tooltip--level-3__title">Commodity code</strong>
+        <p class="tooltip--level-3__intro">Commodity code <strong>0603150000</strong> cannot be found on the document reference <strong>GBCHD2025.6966610</strong>. Check that the code is correct.</p>
+        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#item-13">View details</a></p>
+      </span>
+    </td>
+    <td class="govuk-table__cell">LILIES</td>
+    <td class="govuk-table__cell">640</td>
+    <td class="govuk-table__cell">GBCHD2025.6966610</td>
+    <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">No</strong></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">No match - Commodity code</li></ul></td>
+  </tr>
+  <tr class="no-match PHSI" id="item-14">
+    <td class="govuk-table__cell">14</td>
+    <td class="govuk-table__cell">
+      <span class="tooltiplink error" tabindex="0">0603150000</span>
+      <span class="tooltip tooltip--level-3">
+        <strong class="tooltip--level-3__title">Commodity code</strong>
+        <p class="tooltip--level-3__intro">Commodity code <strong>0603150000</strong> cannot be found on the document reference <strong>GBCHD2025.6966655</strong>. Check that the code is correct.</p>
+        <p class="tooltip--level-3__details"><a class="govuk-link" href="/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches#item-14">View details</a></p>
+      </span>
+    </td>
+    <td class="govuk-table__cell">LILIES</td>
+    <td class="govuk-table__cell">420</td>
+    <td class="govuk-table__cell">GBCHD2025.6966655</td>
+    <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">No</strong></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">No match - Commodity code</li></ul></td>
+  </tr>
+  <tr class="match PHSI release">
+    <td class="govuk-table__cell">15</td>
+    <td class="govuk-table__cell">0603110000</td>
+    <td class="govuk-table__cell">ROSE</td>
+    <td class="govuk-table__cell">2400</td>
+    <td class="govuk-table__cell">GBCHD2025.6966610</td>
+    <td class="govuk-table__cell"><span class="govuk-tag govuk-tag--green">Yes</span></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">PHSI</li></ul></td>
+    <td class="govuk-table__cell decision"><ul class="govuk-list"><li class="PHSI">Release - Inspection complete</li></ul></td>
+  </tr>
+</tbody>

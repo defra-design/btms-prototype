@@ -852,3 +852,28 @@ $app-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' 
 .v7-6 .level-filters__clear {
   font-size: 16px;
 }
+
+// V7.7: No matches grouped by level. Levels 1 and 2 are per line item, level 3 is per commodity code.
+.v7-7 .no-match-level[hidden] {
+  display: none;
+}
+.v7-7 .no-match-level {
+  margin-top: govuk-spacing(4);
+}
+.v7-7 .no-match-level__heading {
+  @include govuk-font($size: 19, $weight: bold);
+  margin: 0 0 govuk-spacing(3);
+  padding-bottom: govuk-spacing(2);
+  border-bottom: 1px solid $govuk-border-colour;
+}
+.v7-7 .no-match-level__number {
+  @include govuk-font($size: 16);
+  color: $govuk-secondary-text-colour;
+  display: inline-block;
+  margin-right: govuk-spacing(2);
+}
+.v7-7 .no-match-card__items {
+  font-size: 14px;
+  font-weight: $govuk-font-weight-regular;
+  margin-left: govuk-spacing(4);
+}

@@ -39,21 +39,21 @@
 
     <h2 class="govuk-heading-m" id="v7-2">Level 3 matching</h2>
     <p class="govuk-body">
-      (November 2026)
+      (December 2026)
       <strong class="govuk-tag govuk-tag--blue">In progress</strong>
     </p>
     <ul class="govuk-list govuk-list--bullet app-prototype-index__list">
       {{ prototypeLink(
+        '/mvp/v7-7/25GBDJRJCC9G1PKAR0/no-matches',
+        'V7.7: Commodity grouping',
+        'A new design based on commodity grouping to reduce repetition of fields. No matches are grouped by level: levels 1 and 2 are shown per line item, and level 3 adds up line items with the same commodity code across documents. The Latest tab has line items that share commodity codes on different documents.',
+        updated='21 December 2026'
+      ) }}
+      {{ prototypeLink(
         '/mvp/v7-6/25GBDJRJCC9G1PKAR0/no-matches',
         'V7.6: No matches page updates',
         'A simpler No matches page: one line per item with a short reason tag, and each matching level is its own row that opens and closes. Matched levels are quieter, levels that were not checked are hidden, and the Level 3 table includes the commodity code.',
-        updated='27 November 2026'
-      ) }}
-      {{ prototypeLink(
-        '/mvp/v7-5/25GBDJRJCC9G1PKAR0',
-        'V7.5: No match labels and tooltips',
-        'Updates column headers to be more solution agnostic, for example CHED reference is now Document reference. The same pattern has been applied to the individual tooltips.',
-        updated='20 November 2026'
+        updated='10 December 2026'
       ) }}
     </ul>
 
@@ -63,6 +63,12 @@
       </summary>
       <div class="govuk-details__text">
         <ul class="govuk-list govuk-list--bullet app-prototype-index__list">
+        {{ prototypeLink(
+          '/mvp/v7-5/25GBDJRJCC9G1PKAR0',
+          'V7.5: No match labels and tooltips',
+          'Updates column headers to be more solution agnostic, for example CHED reference is now Document reference. The same pattern has been applied to the individual tooltips.',
+          updated='20 November 2026'
+        ) }}
         {{ prototypeLink(
           '/mvp/v7-4/25GBDJRJCC9G1PKAR0',
           'V7.4: No match standalone page version 3',
